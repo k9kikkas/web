@@ -1,0 +1,145 @@
+@media only screen and (min-width: 768px) {
+    header .logo {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+
+    .header-right {
+        float: none;
+    }
+}
+
+.container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    box-sizing: border-box;
+    padding: 0 24px;
+}
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    max-width: 280px;
+    height: auto;
+}
+
+header>.logo {
+    height: 78px;
+    width: 310px;
+    position: relative;
+}
+
+header>.header-right {
+    color: #2C2C2C;
+    text-align: center;
+    display: inline-block;
+    position: absolute;
+    right: 1px;
+    font-size: 32px;
+}
+
+.essa {
+    background-color: #EB1A1F;
+    height: 663px;
+    padding-top: 47px;
+    padding-bottom: 60px;
+    padding-left: 240px;
+    padding-right: 240px;
+}
+
+.essa h1 {
+    font-size: 100px;
+}
+
+.essa>h1,
+p {
+    color: white;
+}
+
+.nupp {
+    color: white;
+    background-color: #D3041E;
+    border-radius: 5px;
+    border-color: white;
+    border-style: solid;
+}
+
+.tein {
+    background-color: white;
+    height: 756px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 240px;
+    padding-right: 240px;
+}
+
+.tein>h2 {
+    color: #2C2C2C;
+    text-align: center;
+}
+
+.tein>p {
+    color: #2C2C2C;
+}
+
+article {
+    padding-left: 24;
+    padding-right: 24;
+}
+
+.toidu {
+    font-size: 16;
+    font-weight: bold;
+}
+
+.lisand {
+    font-size: 15;
+    font-weight: 200;
+}
+
+.asi {
+    font-size: 12;
+    font-weight: lighter;
+    display: inline-block;
+    padding-inline: 30px;
+    padding-left: 0;
+}
+
+.hind,
+.hind2 {
+    font-size: 32.06;
+    display: inline-block;
+}
+
+.hind2 {
+    color: #EB1A1F;
+}
+
+.kolm {
+    background-color: #F3E3D7;
+    height: 686px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 240px;
+    padding-right: 240px;
+}
+
+footer {
+    background-color: #4F4F50;
+    height: 137px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+footer>p {
+    text-align: center;
+}
