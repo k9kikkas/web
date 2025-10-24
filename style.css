@@ -10,6 +10,10 @@
     }
 }
 
+h1, h2, p {
+    font-family: "Manrope", sans-serif;
+}
+
 .container {
     width: 100%;
     max-width: 1400px;
@@ -23,26 +27,29 @@ header {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: space-between;
+    padding: 24px;
 }
 
-.logo {
+.apotheka-logo {
     max-width: 280px;
-    height: auto;
+    height: 60px;
 }
 
-header>.logo {
-    height: 78px;
-    width: 310px;
-    position: relative;
-}
-
-header>.header-right {
+a {
+    font-size: 16px;
     color: #2C2C2C;
-    text-align: center;
-    display: inline-block;
-    position: absolute;
-    right: 1px;
-    font-size: 32px;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
 }
 
 .essa {
@@ -54,13 +61,17 @@ header>.header-right {
     padding-right: 240px;
 }
 
-.essa h1 {
-    font-size: 100px;
+h1 {
+    font-size: 50px;
+    color:white;
 }
 
-.essa>h1,
-p {
+.essa p {
     color: white;
+}
+
+.essa-image {
+    display: flex;
 }
 
 .nupp {
